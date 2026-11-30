@@ -1,0 +1,12 @@
+<CodeBlock language="text" editable>
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+*.log
+logs/
+token.json
+credentials.json
+</CodeBlock>
